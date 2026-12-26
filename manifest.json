@@ -1,0 +1,8 @@
+{
+  "type": "preload-native",
+  "name": "fc Freecam",
+  "author": "fc",
+  "version": "0.1.0",
+  "entry": "libfc_freecam.so",
+  "minecraft_versions": ["1.26.70*"]
+}
